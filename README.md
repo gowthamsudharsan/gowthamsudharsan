@@ -1,8 +1,9 @@
 <h1 align="left">Hi, I'm Gowtham</h1>
 
-**Data Analyst in Dublin, Ireland.** I build the reporting that operational teams actually open on a Monday morning: SQL to get the data right, Python to automate the boring parts, and Tableau or Power BI to tell the story.
+**Data Analyst in Dublin, Ireland.** I build the reporting that operational teams actually open on a Monday morning: SQL to get the data right, Python and Microsoft Copilot to automate the boring parts, and Tableau or Power BI to tell the story.
 
 - Currently a **Data Analyst at Vhi Healthcare**, running tracking and evaluation for a member-enrolment programme (weekly Tableau dashboards, a Python KPI scorecard, cross-team reporting SLAs)
+- I build **Microsoft Copilot agents** that automate everyday tasks and summarise call transcriptions, and use Copilot to draft and review SQL and Python
 - Previously **Data Analyst, Business Consulting at HSBC** in Bengaluru, where I led a team of four analysts and was named best performer for 2024
 - **MSc Data Analytics**, National College of Ireland
 - Open to **data analyst, BI and reporting roles in Ireland**
@@ -15,14 +16,14 @@
 
 ### Projects in progress
 
-Public versions of the problems I solve at work, built on open or synthetic data. Repos go live here as each one is finished.
+Public projects on open data, showing the kind of problems I solve at work. Repos go live here as each one is finished.
 
 | Project | What it answers | Stack |
 |---|---|---|
-| Enrolment funnel analytics | Where do members drop out between first call and enrolment? | SQL · Python · Tableau |
+| Irish hospital waiting lists | Where is pressure building in Irish hospitals, by specialty and wait band? | SQL · Python · Tableau |
 | Automated KPI scorecard | Can a weekly scorecard build itself from one CSV? | Python · pandas · openpyxl |
 | Irish jobs radar | Which analyst roles fit best, and what tools do Irish employers want? | Python · Excel |
-| Why customers say no | What themes sit behind "not interested" call outcomes? | Python · NLP · Power BI |
+| Why customers say no | Can an LLM reliably tag free-text comments into themes, and how accurate is it? | Python · LLM API · Power BI |
 | Grocery sales dashboard | Which promotions and categories actually move weekly sales? | SQL · Power BI · DAX |
 | Bank customer segments | Which customer groups should a campaign target first? | SQL · Python · scikit-learn |
 
@@ -38,16 +39,18 @@ Public versions of the problems I solve at work, built on open or synthetic data
 ![Alteryx](https://img.shields.io/badge/Alteryx-0078C0?style=flat-square&logo=alteryx&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Copilot](https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=flat-square&logo=githubcopilot&logoColor=white)
 
 ### How I work
 
 - Start from the decision someone needs to make, then work back to the data
 - Agree definitions and deadlines with the people who supply the data before building anything
 - Automate anything I have to do twice, and document it so someone else can run it
+- Use AI to work faster, and check every AI output before it reaches a report
 
 ### Certifications
 
-Tableau Prep 1 · AI for Data Analysis (Google) · Fundamentals of Azure Databricks · Mastering Advanced SQL Queries (Coursera) · Alteryx for Financial Services · Python Functions for Data Science · AI Foundations: Machine Learning
+Tableau Desktop II (Salesforce) · Tableau Prep I (Salesforce) · AI for Data Analysis (Google) · Fundamentals of Azure Databricks · Mastering Advanced SQL Queries (Coursera) · Alteryx for Financial Services · Python Functions for Data Science · AI Foundations: Machine Learning
 
 ---
 
