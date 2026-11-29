@@ -7,7 +7,7 @@
 - **MSc Data Analytics**, National College of Ireland
 - Open to **data analyst, BI and reporting roles in Ireland**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_site-1240e0?style=flat-square)](https://gowthamsudharsan.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_site-1240e0?style=flat-square)](https://gowthamsudharsan.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowtham-sudharsan)
 [![Email](https://img.shields.io/badge/Email-gowthamreddy710%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:gowthamreddy710@gmail.com)
 
