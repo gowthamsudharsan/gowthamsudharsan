@@ -20,7 +20,7 @@ Learning games I planned, coded, tested and deployed with Claude AI and generati
 
 | Game | What it teaches | Play |
 |---|---|---|
-| ML Quest | 12 core machine learning models, from linear regression to neural networks, with live animations and step-by-step Python | [Play](https://gowthamsudharsan.github.io/ml-quest/) |
+| ML Quest | 11 core machine learning models, from linear regression to neural networks, with live animations and step-by-step Python | [Play](https://gowthamsudharsan.github.io/ml-quest/) |
 | AI Quest | AI for data analytics, with hands-on ML labs, prompt engineering, RAG and responsible AI | [Play](https://gowthamsudharsan.github.io/ai-quest/) |
 | SQL Quest | SQL from the first SELECT to window functions and cohort retention | [Play](https://gowthamsudharsan.github.io/sql-quest/) |
 
