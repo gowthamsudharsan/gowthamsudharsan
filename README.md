@@ -14,6 +14,16 @@
 
 ---
 
+### Live projects
+
+Learning games I planned, coded, tested and deployed with Claude AI and generative AI tools. They're free to play in the browser.
+
+| Game | What it teaches | Play |
+|---|---|---|
+| ML Quest | 12 core machine learning models, from linear regression to neural networks, with live animations and step-by-step Python | [Play](https://gowthamsudharsan.github.io/ml-quest/) |
+| AI Quest | AI for data analytics, with hands-on ML labs, prompt engineering, RAG and responsible AI | [Play](https://gowthamsudharsan.github.io/ai-quest/) |
+| SQL Quest | SQL from the first SELECT to window functions and cohort retention | [Play](https://gowthamsudharsan.github.io/sql-quest/) |
+
 ### Projects in progress
 
 Public projects on open data, showing the kind of problems I solve at work. Repos go live here as each one is finished.
